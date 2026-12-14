@@ -1,8 +1,3 @@
----
-name: bug-fixes-to-property-tests
-description: 用于盘点项目修过的每个缺陷、把历史回归用例扩展为属性测试（property test），或核查历史修复的属性测试覆盖率。
----
-
 # 把历史缺陷转化为属性测试
 
 ## 1. 盘点修复记录

@@ -1,8 +1,3 @@
----
-name: verify-implicit-invariants
-description: 用于需要系统盘点代码中的隐式不变量，并要求给出形式化证明或可复验反例的任务。
----
-
 # 验证隐式不变量
 
 ## 1. 盘点范围内的不变量
